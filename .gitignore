@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Model weights (too large for git)
+*.pt
+!yolov8n.pt
+!yolov8s.pt
+
+# Training outputs
+runs/
+detect_temp/
+detected_outputs/
+
+# Dataset (too large)
+images/
+labels/
+Deep Learning/
+test/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
